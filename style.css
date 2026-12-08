@@ -634,3 +634,10 @@ main .town-feature img {
         height: 260px;
     }
 }
+.grilled-fish-img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    object-position: center;
+    background: #ffffff;
+}
