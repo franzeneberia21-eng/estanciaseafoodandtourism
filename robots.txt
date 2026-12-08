@@ -1,5 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://franzeneberia21-eng.github.io/estancia-tourism-website/sitemap.xml
+Sitemap: https://franzeneberia21-eng.github.io/estanciafoodandtourism/sitemap.xml
