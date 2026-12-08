@@ -615,3 +615,44 @@ footer p {
         height: 250px;
     }
 }
+
+/* FORCE CENTER THE TOWN FEATURE */
+main .feature {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    width: 100% !important;
+    max-width: 1100px !important;
+    margin: 60px auto !important;
+    padding: 40px 20px !important;
+    box-sizing: border-box !important;
+}
+
+main .feature > div {
+    width: 100% !important;
+    max-width: 750px !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+}
+
+main .feature > img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 750px !important;
+    height: 380px !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    margin: 0 auto !important;
+}
+
+main .feature .btn {
+    display: inline-block !important;
+}
+
+@media (max-width: 768px) {
+    main .feature > img {
+        height: 250px !important;
+    }
+}
