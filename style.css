@@ -1,0 +1,572 @@
+
+/* =========================================
+   ESTANCIA SEAFOOD HERITAGE & TOURISM
+   Clean Modern Coastal Website
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+:root {
+    --teal: #087e88;
+    --teal-light: #20a4a4;
+    --navy: #102f49;
+    --cream: #faf8f2;
+    --white: #ffffff;
+    --text: #273d49;
+    --muted: #687b82;
+    --border: #e6e8e3;
+    --shadow: 0 8px 25px rgba(16, 47, 73, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* =========================================
+   HEADER AND NAVIGATION
+========================================= */
+
+header {
+    min-height: 82px;
+    padding: 12px 6%;
+    background: rgba(255, 255, 255, 0.97);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--navy);
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--teal);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    padding: 9px 0;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--teal);
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--teal);
+    left: 0;
+    bottom: 0;
+    transition: 0.3s;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: var(--teal);
+    color: white;
+    padding: 9px 13px;
+    border-radius: 7px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* =========================================
+   HOMEPAGE HERO
+========================================= */
+
+.hero {
+    min-height: 510px;
+    display: flex;
+    align-items: center;
+    padding: 65px 7%;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 249, 236, 0.94) 0%,
+        rgba(255, 249, 236, 0.75) 38%,
+        rgba(255, 249, 236, 0.05) 100%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 570px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    color: var(--navy);
+    line-height: 1.12;
+    margin: 12px 0;
+}
+
+.hero-content p {
+    color: var(--text);
+    font-size: 17px;
+    max-width: 500px;
+    margin: 18px 0 25px;
+}
+
+.hero-content .eyebrow {
+    color: var(--teal);
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: var(--teal);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 14px;
+    border: 2px solid var(--teal);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: var(--navy);
+    border-color: var(--navy);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 11px 24px;
+    border: 2px solid var(--teal);
+    border-radius: 30px;
+    color: var(--teal);
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: var(--teal);
+    color: white;
+}
+
+/* =========================================
+   GENERAL SECTIONS
+========================================= */
+
+.section {
+    padding: 65px 7%;
+}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(27px, 4vw, 38px);
+    color: var(--navy);
+    margin-bottom: 18px;
+    line-height: 1.3;
+}
+
+.section p {
+    color: var(--muted);
+    margin-bottom: 17px;
+    font-size: 15px;
+}
+
+.eyebrow {
+    color: var(--teal) !important;
+    font-size: 13px !important;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px !important;
+}
+
+/* =========================================
+   PAGE BANNERS
+========================================= */
+
+.page-banner {
+    min-height: 250px;
+    padding: 65px 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #d8eeee, #eef4ed);
+}
+
+.page-banner h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: clamp(35px, 5vw, 52px);
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+/* =========================================
+   TWO COLUMN SECTIONS
+========================================= */
+
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.two-column img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+/* =========================================
+   DISCOVER / FEATURE CARDS
+========================================= */
+
+.discover {
+    text-align: center;
+}
+
+.discover h2 {
+    text-align: center;
+}
+
+.card-grid,
+.discover-grid,
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card,
+.feature-card,
+.discover-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.card:hover,
+.feature-card:hover,
+.discover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(16, 47, 73, 0.14);
+}
+
+.card img,
+.feature-card img,
+.discover-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-content,
+.feature-content {
+    padding: 20px;
+}
+
+.card h3,
+.feature-card h3,
+.discover-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 21px;
+    margin: 14px 18px;
+}
+
+.card p,
+.feature-card p {
+    padding: 0 18px 18px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* =========================================
+   GENERAL LISTS
+========================================= */
+
+.section ul,
+.section ol {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+.section li {
+    color: var(--muted);
+    margin-bottom: 9px;
+}
+
+/* =========================================
+   FORMS
+========================================= */
+
+form {
+    max-width: 650px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    background: white;
+    color: var(--text);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(8, 126, 136, 0.1);
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 27px 7%;
+    margin-top: 25px;
+}
+
+footer p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.85);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+    header {
+        padding: 14px 4%;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .card-grid,
+    .discover-grid,
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        min-height: 70px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 3px;
+        padding: 12px 0;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    nav a {
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 55px 6%;
+        background-position: center;
+    }
+
+    .hero::before {
+        background: rgba(255, 249, 236, 0.78);
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .two-column {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .two-column img {
+        height: 270px;
+    }
+
+    .page-banner {
+        min-height: 200px;
+        padding: 45px 6%;
+    }
+
+    .card-grid,
+    .discover-grid,
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card img,
+    .feature-card img,
+    .discover-card img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 420px) {
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .btn,
+    .btn-outline {
+        padding: 10px 17px;
+        font-size: 13px;
+    }
+}
+
+/* Fix Learn More About Our Town button alignment */
+
+.hero-content .btn,
+.hero-content .btn-outline {
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+.hero-content {
+    padding: 10px 15px;
+}
+
+@media (max-width: 768px) {
+    .hero-content .btn,
+    .hero-content .btn-outline {
+        margin: 6px 5px 6px 0;
+    }
+}
